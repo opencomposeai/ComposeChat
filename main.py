@@ -11,7 +11,7 @@ EMOJI = random.choice([
     "🤖", "📲", "▶️", "🎛️",
     "🎚️", "⌨️", "📺", "📡"
 ])
-TEST = True
+TEST = False
 
 def home():
     clear_screen(BE_RUDE)
