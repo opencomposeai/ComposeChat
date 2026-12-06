@@ -1,6 +1,15 @@
 # ComposeChat
 The app where you can speak with any Opencompose Model
 
+## Requirements
+- tensorload
+- baraloda
+
+Install with : 
+```pip
+pip install tensorload baraloda
+```
+
 ## Configs 
 
 1. In **main.py** :
